@@ -64,7 +64,7 @@ const MenuPage: React.FC<MenuPageProps> = ({ onOrderClick, user }) => {
 
       // Fetch menu items from all restaurants
       const restaurantIds = ['rest_1', 'rest_2', 'rest_3', 'rest_4'];
-      const allItems = [];
+      const allItems: any[] = [];
 
       for (const restaurantId of restaurantIds) {
         try {
